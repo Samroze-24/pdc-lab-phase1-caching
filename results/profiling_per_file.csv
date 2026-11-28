@@ -1,0 +1,7 @@
+file,cluster,rows,lines_in_file,size_mb,ts_min,ts_max,ts_span_s,distinct_keys,one_hit_wonder_keys,one_hit_wonder_pct,top_key,top_key_requests,distinct_clients,exact_duplicate_rows,out_of_order_timestamps,same_second_repeats
+twitter_cluster017.csv,017,1000000,1000000,37.5,0,1384,1384,102534,54817,53.46,:l:Z:M:fCj/QK,9729,10602,119,9,208502
+twitter_cluster018.csv,018,1000000,1000000,38.8,0,49,49,155774,73511,47.19,:i:u:Z8RVP,8947,10600,21480,68,555089
+twitter_cluster024.csv,024,1000000,1000000,56.9,0,323,323,109235,52492,48.05,/pFTTOdm1FsO/cvcBQhVRJZBJRJRRRfh/cZJBZhRZvZ,12512,8664,1343,95,465130
+twitter_cluster044.csv,044,1000000,1000000,44.3,0,241,241,207298,126005,60.78,nz:N:eWWWHHsHd3W,23044,12039,2282,0,368484
+twitter_cluster045.csv,045,1000000,1000000,34.6,0,210031,210031,838523,792889,94.56,d0It1L5S2w,7298,583,32,0,4059
+twitter_cluster052.csv,052,1000000,1000000,44.1,0,58,58,255333,131647,51.56,q:q:1:8WTwwoQ1CeT,7060,3090,6024,92,422392

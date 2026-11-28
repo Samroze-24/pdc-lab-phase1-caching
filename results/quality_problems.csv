@@ -1,0 +1,15 @@
+id,problem,rows,pct
+P1,Missing value in any of the 7 fields,0,0.0
+P2,Line with a field count other than 7 (malformed CSV line),0,0.0
+P3,Timestamp goes backwards vs the previous row in file order,264,0.0044
+P4,Exact duplicate full row (all 7 fields identical),31280,0.5213
+P5,Write operation (set/add/replace/cas/append/prepend) with TTL = 0,139,0.0023
+P6,Read operation (get/gets/delete/incr/decr) with TTL > 0,0,0.0
+P7,GET/GETS with value_size = 0 (no value returned),482765,8.0461
+P8,DELETE with value_size > 0,0,0.0
+P9,SET with value_size = 0,0,0.0
+P10,TTL within 2 s of a round TTL but not equal to it,167,0.0028
+P11,TTL shorter than 60 s (ultra-short TTL),217,0.0036
+P12,"Key has no ':' delimiter, so no namespace can be parsed",2000000,33.3333
+P13,Key starts with ':' (empty first namespace segment),2000000,33.3333
+P14,Recorded key_size disagrees with len(key),0,0.0
