@@ -11,7 +11,7 @@ University of South Asia, Lahore
 | Member | Roll no. | Responsibility (Phase 1) |
 |---|---|---|
 | Muhammad Umer Samroze (lead) | B-28352 | Profiling pipeline, parallel implementation, benchmarking |
-| Muhammad Zeeshan | B-28475 | Eviction simulators (LRU/LFU/FIFO), cleaning rules |
+| Muhammad Zeeshan | B-28475 | Eviction simulators (LRU/LFU/FIFO), cleaning rules (P1–P20) |
 | Muhammad Aneeq Tahir | B-28276 | Partitioning / sharding strategies, distributed run |
 | Noor Ul Ain Najeeb | B-28292 | Visualisation (Figures 1–4), final report, viva preparation |
 
